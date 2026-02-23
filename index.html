@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aurum — A luxury fine-dining experience where culinary artistry meets timeless elegance. Reserve your table today."
+    />
+    <meta
+      name="keywords"
+      content="luxury restaurant, fine dining, gourmet, reservation, culinary experience"
+    />
+    <title>Aurum — Fine Dining & Culinary Excellence</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- GSAP -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+      defer
+    ></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Aurum</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#booking" class="nav-link">Reservations</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span class="theme-icon" id="themeIcon">🌙</span>
+          </button>
+          <button class="btn-login" id="loginBtn">Sign In</button>
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-tagline" id="heroTagline">Est. 2018 — Fine Dining</p>
+        <h1 class="hero-title" id="heroTitle">
+          <span class="title-line">Where Culinary</span>
+          <span class="title-line title-accent">Artistry</span>
+          <span class="title-line">Meets Elegance</span>
+        </h1>
+        <p class="hero-description" id="heroDesc">
+          An extraordinary dining experience crafted with passion, precision,
+          and the finest seasonal ingredients from around the world.
+        </p>
+        <div class="hero-ctas" id="heroCtas">
+          <a href="#booking" class="btn btn-primary">Book a Table</a>
+          <a href="#menu" class="btn btn-outline">View Menu</a>
+        </div>
+        <div class="hero-scroll-hint" id="heroScroll">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT ═══════════════════ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-col animate-on-scroll">
+            <div class="about-image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=750&fit=crop&q=80"
+                alt="Executive Chef"
+                class="about-image"
+                loading="lazy"
+              />
+              <div class="about-image-accent"></div>
+            </div>
+            <div class="about-experience">
+              <span class="experience-number">25+</span>
+              <span class="experience-label">Years of<br />Excellence</span>
+            </div>
+          </div>
+          <div class="about-text-col animate-on-scroll">
+            <span class="section-label">Our Story</span>
+            <h2 class="section-title">
+              A Legacy of<br /><em>Culinary Mastery</em>
+            </h2>
+            <div class="about-divider"></div>
+            <p class="about-text">
+              Aurum was born from a singular vision — to create a dining
+              experience that transcends the ordinary. Founded by Chef Laurent
+              Dubois, our kitchen marries classical French technique with bold,
+              contemporary flavors drawn from the world's finest culinary
+              traditions.
+            </p>
+            <p class="about-text">
+              Every dish tells a story. We source our ingredients from trusted
+              local farmers, artisanal producers, and the most pristine waters.
+              Our commitment to sustainability is matched only by our dedication
+              to creating moments of pure gastronomic wonder.
+            </p>
+            <div class="about-signature">
+              <img
+                src="https://i.imgur.com/8Km9tLL.png"
+                alt=""
+                class="signature-img"
+                style="display: none"
+              />
+              <div class="signature-text">
+                <span class="signature-name">Laurent Dubois</span>
+                <span class="signature-role">Executive Chef & Founder</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ MENU ═══════════════════ -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-label">The Menu</span>
+          <h2 class="section-title">Seasonal <em>Offerings</em></h2>
+          <p class="section-subtitle">
+            Each dish is a celebration of flavor, texture, and artistry —
+            crafted with ingredients at the peak of their season.
+          </p>
+        </div>
+
+        <div class="menu-tabs animate-on-scroll">
+          <button class="menu-tab active" data-category="starters">
+            Starters
+          </button>
+          <button class="menu-tab" data-category="mains">Main Course</button>
+          <button class="menu-tab" data-category="desserts">Desserts</button>
+          <button class="menu-tab" data-category="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Starters -->
+          <div class="menu-card" data-category="starters">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=400&h=300&fit=crop&q=80"
+                alt="Seared Scallops"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Seared Scallops</h3>
+                <span class="menu-card-price">$42</span>
+              </div>
+              <p class="menu-card-desc">
+                Hand-dived scallops, cauliflower purée, truffle vinaigrette,
+                micro herbs
+              </p>
+              <span class="menu-card-tag">Chef's Selection</span>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="starters">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop&q=80"
+                alt="Wagyu Tartare"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Wagyu Tartare</h3>
+                <span class="menu-card-price">$48</span>
+              </div>
+              <p class="menu-card-desc">
+                A5 Wagyu beef, quail egg yolk, shallot, capers, sourdough crisps
+              </p>
+              <span class="menu-card-tag">Signature</span>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="starters">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1551248429-40975aa4de74?w=400&h=300&fit=crop&q=80"
+                alt="Burrata"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Heirloom Burrata</h3>
+                <span class="menu-card-price">$34</span>
+              </div>
+              <p class="menu-card-desc">
+                Creamy burrata, heirloom tomatoes, basil oil, aged balsamic,
+                pine nuts
+              </p>
+            </div>
+          </div>
+
+          <!-- Mains -->
+          <div class="menu-card" data-category="mains" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=300&fit=crop&q=80"
+                alt="Wagyu Ribeye"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Wagyu Ribeye</h3>
+                <span class="menu-card-price">$95</span>
+              </div>
+              <p class="menu-card-desc">
+                Dry-aged 120 days, bone marrow jus, roasted garlic, seasonal
+                vegetables
+              </p>
+              <span class="menu-card-tag">Signature</span>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="mains" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop&q=80"
+                alt="Pan-Seared Sea Bass"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Chilean Sea Bass</h3>
+                <span class="menu-card-price">$78</span>
+              </div>
+              <p class="menu-card-desc">
+                Miso-glazed, edamame purée, crispy shallots, yuzu beurre blanc
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="mains" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=400&h=300&fit=crop&q=80"
+                alt="Duck Breast"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Roasted Duck Breast</h3>
+                <span class="menu-card-price">$72</span>
+              </div>
+              <p class="menu-card-desc">
+                Cherry gastrique, foie gras mousse, roasted root vegetables,
+                thyme jus
+              </p>
+              <span class="menu-card-tag">Chef's Selection</span>
+            </div>
+          </div>
+
+          <!-- Desserts -->
+          <div class="menu-card" data-category="desserts" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop&q=80"
+                alt="Chocolate Soufflé"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Chocolate Soufflé</h3>
+                <span class="menu-card-price">$28</span>
+              </div>
+              <p class="menu-card-desc">
+                Valrhona dark chocolate, gold leaf, crème anglaise, cocoa nib
+                tuile
+              </p>
+              <span class="menu-card-tag">Must Try</span>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="desserts" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop&q=80"
+                alt="Crème Brûlée"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Tahitian Crème Brûlée</h3>
+                <span class="menu-card-price">$24</span>
+              </div>
+              <p class="menu-card-desc">
+                Tahitian vanilla bean, caramelized sugar, fresh berries,
+                lavender shortbread
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="desserts" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&h=300&fit=crop&q=80"
+                alt="Tiramisu"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Deconstructed Tiramisu</h3>
+                <span class="menu-card-price">$26</span>
+              </div>
+              <p class="menu-card-desc">
+                Espresso-soaked savoiardi, mascarpone cloud, Amaretto, cocoa
+                dust
+              </p>
+            </div>
+          </div>
+
+          <!-- Drinks -->
+          <div class="menu-card" data-category="drinks" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400&h=300&fit=crop&q=80"
+                alt="Signature Cocktail"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">The Aurum Old Fashioned</h3>
+                <span class="menu-card-price">$22</span>
+              </div>
+              <p class="menu-card-desc">
+                Aged bourbon, demerara, Angostura, orange peel, smoked rosemary
+              </p>
+              <span class="menu-card-tag">Signature</span>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="drinks" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=400&h=300&fit=crop&q=80"
+                alt="Wine Selection"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Sommelier's Selection</h3>
+                <span class="menu-card-price">$35</span>
+              </div>
+              <p class="menu-card-desc">
+                Curated wine pairing, changes seasonally — ask your sommelier
+                for today's pour
+              </p>
+            </div>
+          </div>
+
+          <div class="menu-card" data-category="drinks" style="display: none">
+            <div class="menu-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop&q=80"
+                alt="Espresso Martini"
+                loading="lazy"
+              />
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Espresso Martini</h3>
+                <span class="menu-card-price">$20</span>
+              </div>
+              <p class="menu-card-desc">
+                Fresh espresso, premium vodka, coffee liqueur, vanilla bean,
+                three-bean garnish
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ BOOKING ═══════════════════ -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="booking-wrapper">
+          <div class="booking-info animate-on-scroll">
+            <span class="section-label">Reservations</span>
+            <h2 class="section-title">Reserve Your<br /><em>Experience</em></h2>
+            <p class="booking-text">
+              Join us for an unforgettable evening. Our team will ensure every
+              detail of your visit is nothing short of extraordinary.
+            </p>
+            <div class="booking-features">
+              <div class="booking-feature">
+                <span class="feature-icon">🕯️</span>
+                <div>
+                  <h4>Intimate Dining</h4>
+                  <p>Private rooms available for special occasions</p>
+                </div>
+              </div>
+              <div class="booking-feature">
+                <span class="feature-icon">🍷</span>
+                <div>
+                  <h4>Wine Pairing</h4>
+                  <p>Sommelier-curated pairings for every course</p>
+                </div>
+              </div>
+              <div class="booking-feature">
+                <span class="feature-icon">🌿</span>
+                <div>
+                  <h4>Dietary Accommodations</h4>
+                  <p>Tailored menus for all dietary requirements</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form-wrapper animate-on-scroll">
+            <form class="booking-form" id="bookingForm">
+              <h3 class="form-title">Make a Reservation</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bookDate">Date</label>
+                  <input type="date" id="bookDate" name="date" required />
+                </div>
+                <div class="form-group">
+                  <label for="bookTime">Time</label>
+                  <select id="bookTime" name="time" required>
+                    <option value="">Select time</option>
+                    <option value="17:00">5:00 PM</option>
+                    <option value="17:30">5:30 PM</option>
+                    <option value="18:00">6:00 PM</option>
+                    <option value="18:30">6:30 PM</option>
+                    <option value="19:00">7:00 PM</option>
+                    <option value="19:30">7:30 PM</option>
+                    <option value="20:00">8:00 PM</option>
+                    <option value="20:30">8:30 PM</option>
+                    <option value="21:00">9:00 PM</option>
+                    <option value="21:30">9:30 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="bookGuests">Number of Guests</label>
+                <select id="bookGuests" name="guests" required>
+                  <option value="">Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7-10">7–10 Guests (Private Dining)</option>
+                  <option value="10+">10+ Guests (Event)</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bookName">Full Name</label>
+                  <input
+                    type="text"
+                    id="bookName"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="bookPhone">Phone</label>
+                  <input
+                    type="tel"
+                    id="bookPhone"
+                    name="phone"
+                    placeholder="+1 (555) 000-0000"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="bookEmail">Email</label>
+                <input
+                  type="email"
+                  id="bookEmail"
+                  name="email"
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="bookNotes">Special Requests</label>
+                <textarea
+                  id="bookNotes"
+                  name="notes"
+                  placeholder="Allergies, celebrations, seating preferences..."
+                  rows="3"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Confirm Reservation
+              </button>
+            </form>
+
+            <!-- Confirmation -->
+            <div
+              class="booking-confirmation"
+              id="bookingConfirmation"
+              style="display: none"
+            >
+              <div class="confirmation-icon">✦</div>
+              <h3>Reservation Confirmed</h3>
+              <p>
+                Thank you, <span id="confirmName"></span>. We look forward to
+                welcoming you.
+              </p>
+              <div class="confirmation-details" id="confirmDetails"></div>
+              <p class="confirmation-note">
+                A confirmation email has been sent to
+                <span id="confirmEmail"></span>.
+              </p>
+              <button class="btn btn-outline" id="newBookingBtn">
+                Make Another Reservation
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ GALLERY ═══════════════════ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-label">Gallery</span>
+          <h2 class="section-title">A Glimpse Inside <em>Aurum</em></h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item-lg animate-on-scroll">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop&q=80"
+              alt="Fine dining atmosphere"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"><span>The Experience</span></div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&h=400&fit=crop&q=80"
+              alt="Gourmet plating"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"><span>Culinary Art</span></div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img
+              src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=500&h=400&fit=crop&q=80"
+              alt="Bar area"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"><span>The Bar</span></div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img
+              src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&h=400&fit=crop&q=80"
+              alt="Private dining"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"><span>Private Dining</span></div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img
+              src="https://images.unsplash.com/photo-1550966871-3ed3cdb51f3a?w=500&h=400&fit=crop&q=80"
+              alt="Dessert presentation"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"><span>Sweet Endings</span></div>
+          </div>
+          <div class="gallery-item gallery-item-lg animate-on-scroll">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop&q=80"
+              alt="Restaurant interior"
+              loading="lazy"
+            />
+            <div class="gallery-overlay"><span>The Ambiance</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-label">Testimonials</span>
+          <h2 class="section-title">What Our <em>Guests Say</em></h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "An extraordinary evening from start to finish. The tasting menu
+              was a revelation — each course more inspired than the last. The
+              service was impeccable, and the ambiance transported us to another
+              world."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&q=80"
+                  alt="Sarah Mitchell"
+                  loading="lazy"
+                />
+              </div>
+              <div class="author-info">
+                <span class="author-name">Sarah Mitchell</span>
+                <span class="author-detail">Food Critic, The Herald</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "We celebrated our anniversary at Aurum, and it was the most
+              memorable dining experience of our lives. Chef Dubois personally
+              curated our menu. Simply magical."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&q=80"
+                  alt="James & Emily R."
+                  loading="lazy"
+                />
+              </div>
+              <div class="author-info">
+                <span class="author-name">James & Emily R.</span>
+                <span class="author-detail">Anniversary Celebration</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "The Wagyu Ribeye alone is worth the visit. The wine pairing
+              elevated every bite. Aurum is not just a restaurant — it's a
+              destination. I've already booked my next visit."
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img
+                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&q=80"
+                  alt="Michael Chen"
+                  loading="lazy"
+                />
+              </div>
+              <div class="author-info">
+                <span class="author-name">Michael Chen</span>
+                <span class="author-detail">Regular Guest</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT ═══════════════════ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info animate-on-scroll">
+            <span class="section-label">Contact</span>
+            <h2 class="section-title">Visit <em>Aurum</em></h2>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <h4>Address</h4>
+                  <p>42 Grosvenor Place<br />Mayfair, London W1K 2HP</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <h4>Reservations</h4>
+                  <p>+44 (0)20 7946 0123</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <h4>Email</h4>
+                  <p>reservations@aurum.london</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <h4>Hours</h4>
+                  <p>
+                    Tue – Sat: 5:00 PM – 11:00 PM<br />Sun: 12:00 PM – 4:00 PM
+                    (Brunch)<br />Mon: Closed
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-map animate-on-scroll">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5417389583647!2d-0.15094968422896428!3d51.50161397963318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876052b6b34e30d%3A0xf0e19ca4e16a0f79!2sMayfair%2C%20London!5e0!3m2!1sen!2suk!4v1700000000000!5m2!1sen!2suk"
+              width="100%"
+              height="100%"
+              style="border: 0; border-radius: 12px"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Aurum Restaurant Location"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="nav-logo footer-logo">
+              <span class="logo-icon">✦</span>
+              <span class="logo-text">Aurum</span>
+            </a>
+            <p class="footer-tagline">
+              Where culinary artistry meets timeless elegance.
+            </p>
+          </div>
+          <div class="footer-links-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#booking">Reservations</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                  <circle cx="12" cy="12" r="5"></circle>
+                  <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                </svg>
+              </a>
+              <a href="#" aria-label="Facebook" class="social-link">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                  ></path>
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter" class="social-link">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Aurum Restaurant. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ═══════════════════ LOGIN MODAL ═══════════════════ -->
+    <div class="modal-overlay" id="loginModal">
+      <div class="modal">
+        <button class="modal-close" id="modalClose" aria-label="Close modal">
+          &times;
+        </button>
+        <div class="modal-header">
+          <span class="logo-icon">✦</span>
+          <h2 class="modal-title">Welcome Back</h2>
+          <p class="modal-subtitle">Sign in to manage your reservations</p>
+        </div>
+
+        <div class="modal-tabs">
+          <button class="modal-tab active" data-tab="login">Sign In</button>
+          <button class="modal-tab" data-tab="signup">Create Account</button>
+        </div>
+
+        <!-- Login Form -->
+        <form class="modal-form" id="loginForm">
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input
+              type="email"
+              id="loginEmail"
+              placeholder="your@email.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input
+              type="password"
+              id="loginPassword"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+          <div class="form-row form-actions-row">
+            <label class="checkbox-label">
+              <input type="checkbox" id="rememberMe" /> Remember me
+            </label>
+            <a href="#" class="form-link">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Sign In
+          </button>
+        </form>
+
+        <!-- Signup Form -->
+        <form class="modal-form" id="signupForm" style="display: none">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="signupFirst">First Name</label>
+              <input
+                type="text"
+                id="signupFirst"
+                placeholder="First"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="signupLast">Last Name</label>
+              <input type="text" id="signupLast" placeholder="Last" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input
+              type="email"
+              id="signupEmail"
+              placeholder="your@email.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input
+              type="password"
+              id="signupPassword"
+              placeholder="Min 8 characters"
+              required
+              minlength="8"
+            />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Create Account
+          </button>
+        </form>
+
+        <div class="modal-footer">
+          <p>
+            By continuing, you agree to Aurum's <a href="#">Terms</a> &
+            <a href="#">Privacy Policy</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
